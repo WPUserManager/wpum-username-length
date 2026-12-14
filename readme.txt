@@ -4,11 +4,11 @@ Plugin URI: https://wpusermanager.com
 Contributors: wpusermanager
 Tags: wpum, wp user manager, username, username length
 Requires at least: 4.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Stable Tag: 2.0.6
+Stable Tag: 2.0.7
 
 An add-on for WP User Manager that let's you define minimum and maximum username length.
 
@@ -44,6 +44,12 @@ Here [http://docs.wpusermanager.com/](http://docs.wpusermanager.com/)
 View all the screenshots here [https://wpusermanager.com/screenshots/](https://wpusermanager.com/screenshots/)
 
 == Changelog ==
+
+= 2.0.7 (14th Dec 2026) =
+
+- Fix: Username length limits work again (2.0.5 and 2.0.6 were missing files the plugin needs to load)
+- Improvement: Requires PHP 7.4, as WP User Manager does
+- Improvement: Tested up to WordPress 7.2
 
 = 2.0.6 (24th Feb 2026) =
 
