@@ -4,6 +4,7 @@ Plugin Name: WPUM Username Length
 Plugin URI:  https://wpusermanager.com
 Description: Addon for WP User Manager, Set a minimum and maximum length for usernames upon registration.
 Version:     2.0.6
+Requires PHP: 7.4
 Author:      WP User Manager
 Author URI:  https://wpusermanager.com/
 License:     GPLv3+
@@ -197,7 +198,7 @@ if ( ! class_exists( 'WPUM_Username_Length' ) ) :
 		public function plugin_can_run() {
 			$requirements_check = new WP_Requirements_Check( array(
 				'title' => 'WPUM Username Length',
-				'php'   => '5.5',
+				'php'   => '7.4',
 				'wp'    => '4.9.5',
 				'file'  => __FILE__,
 			) );

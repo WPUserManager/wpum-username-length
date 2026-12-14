@@ -5,6 +5,7 @@ Contributors: wpusermanager
 Tags: wpum, wp user manager, username, username length
 Requires at least: 4.7
 Tested up to: 7.1
+Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Stable Tag: 2.0.6
