@@ -13,7 +13,7 @@
     "url": "https://github.com/alessandrotesoro/wp-user-manager.git"
   },
   "dependencies": {
-    "axios": "^0.18.0",
+    "axios": "^0.34.0",
     "balloon-css": "^0.5.0",
     "lodash.findindex": "^4.6.0",
     "lodash.includes": "^4.3.0",
