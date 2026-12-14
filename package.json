@@ -12,11 +12,6 @@
     "type": "git",
     "url": "https://github.com/alessandrotesoro/wp-user-manager.git"
   },
-  "scripts": {
-    "dev": "webpack-dev-server --inline --progress --config build/webpack.dev.conf.js",
-    "start": "npm run dev",
-    "build": "node build/build.js"
-  },
   "dependencies": {
     "axios": "^0.18.0",
     "balloon-css": "^0.5.0",

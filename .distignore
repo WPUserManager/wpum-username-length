@@ -1,0 +1,19 @@
+# Left out of the release zip and the wordpress.org SVN trunk.
+# Read by the shared deploy workflow (rsync --exclude-from). vendor/ must ship:
+# the plugin stops loading without vendor/autoload.php.
+/.git
+/.github
+/.gitignore
+/.gitattributes
+/.distignore
+/release
+/release.json
+/readme.md
+/node_modules
+/Gruntfile.js
+/package.json
+/yarn.lock
+/composer.json
+/composer.lock
+/distributewp.json
+/.wordpress-org
